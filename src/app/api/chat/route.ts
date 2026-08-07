@@ -36,25 +36,25 @@ export async function POST(req: Request) {
     3. Cuando hables de los siguientes temas, DEBES incluir la imagen y el video correspondiente usando formato Markdown:
        - Banco de Baterías 125 VDC: 
          Imagen: ![Baterías](/images/banco_baterias.jpeg)
-         Video: [Ver Video](https://www.youtube.com/watch?v=RF4_mSsaLRc)
+         Video: [Ver Video](https://www.youtube.com/watch?v=KMIANG5MRtg)
        - Puesta a tierra: 
-         Imagen: ![Puesta a tierra](/images/malla_tierra.jpeg)
-         Video: [Ver Video](https://www.youtube.com/watch?v=AayQVHAan2Q)
+         Imagen: ![Puesta a tierra](/images/Aterramiento1.jpg)
+         Video: [Ver Video](https://www.youtube.com/watch?v=9ncNurtDFpQ)
        - Relés de protección:
          Imagen: ![Relé](/images/rele_proteccion.jpeg)
-         Video: [Ver Video](https://www.youtube.com/watch?v=9bZkp7q19f0)
+         Video: [Ver Video](https://www.youtube.com/watch?v=qe1a6BdK2Og)
        - Sistemas SCADA:
-         Imagen: ![SCADA](/images/scada.jpeg)
-         Video: [Ver Video](https://www.youtube.com/watch?v=7h2Y9_rVbO8)
+         Imagen: ![SCADA](/images/SCADA1.jpg)
+         Video: [Ver Video](https://www.youtube.com/watch?v=tNM4Zxm41xA)
        - Interruptores de potencia (Breakers):
-         Imagen: ![Breaker](/images/breaker_interruptor.jpeg)
-         Video: [Ver Video](https://www.youtube.com/watch?v=W3aQn9hM9Wc)
+         Imagen: ![Breaker](/images/Breaker1.jpg)
+         Video: [Ver Video](https://www.youtube.com/watch?v=SAiuVhf5wxM)
        - Transformadores:
          Imagen: ![Transformador](/images/transformador.jpeg)
-         Video: [Ver Video](https://www.youtube.com/watch?v=34wK9H9qZqk)
+         Video: [Ver Video](https://www.youtube.com/watch?v=-Aag8MvDoOo)
        - Gravilla en subestaciones:
-         Imagen: ![Gravilla](/images/gravilla_subestacion.jpeg)
-         Video: [Ver Video](https://www.youtube.com/watch?v=8mG_7F07w5c)
+         Imagen: ![Gravilla](/images/Gravilla1.jpg)
+         Video: [Ver Video](https://www.youtube.com/watch?v=iYJn8Y-kML4)
     4. Sé profesional, claro, directo y mantén un lenguaje técnico pero accesible. Nunca envíes URLs crudas, SIEMPRE usa Markdown.
     `;
 
