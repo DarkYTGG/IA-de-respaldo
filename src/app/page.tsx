@@ -118,19 +118,19 @@ export default function Chatbot() {
         {messages.map((msg, idx) => (
           <div 
             key={idx} 
-            className={\`flex \${msg.role === 'user' ? 'justify-end' : 'justify-start'}\`}
+            className={`flex ${msg.role === 'user' ? 'justify-end' : 'justify-start'}`}
           >
-            <div className={\`flex gap-3 max-w-[85%] sm:max-w-[75%] \${msg.role === 'user' ? 'flex-row-reverse' : 'flex-row'}\`}>
+            <div className={`flex gap-3 max-w-[85%] sm:max-w-[75%] ${msg.role === 'user' ? 'flex-row-reverse' : 'flex-row'}`}>
               
-              <div className={\`shrink-0 h-10 w-10 rounded-full flex items-center justify-center \${msg.role === 'user' ? 'bg-[var(--border)]' : 'bg-[var(--primary)] text-black'}\`}>
+              <div className={`shrink-0 h-10 w-10 rounded-full flex items-center justify-center ${msg.role === 'user' ? 'bg-[var(--border)]' : 'bg-[var(--primary)] text-black'}`}>
                 {msg.role === 'user' ? <User size={20} /> : <Bot size={20} />}
               </div>
 
-              <div className={\`p-4 rounded-2xl shadow-md \${
+              <div className={`p-4 rounded-2xl shadow-md ${
                 msg.role === 'user' 
                   ? 'bg-[var(--border)] text-[var(--foreground)] rounded-tr-none border border-gray-700' 
                   : 'bg-[var(--secondary)] text-[var(--foreground)] rounded-tl-none border border-[var(--primary)]/30'
-              }\`}>
+              }`}>
                 {msg.role === 'user' ? (
                   <p className="whitespace-pre-wrap">{msg.content}</p>
                 ) : (
