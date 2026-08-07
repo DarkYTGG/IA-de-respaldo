@@ -118,55 +118,24 @@ export default function Chatbot() {
         {messages.map((msg, idx) => (
           <div 
             key={idx} 
-            className={`flex ${msg.role === 'user' ? 'justify-end' : 'justify-start'}`}
+            className={\`flex \${msg.role === 'user' ? 'justify-end' : 'justify-start'}\`}
           >
-            <div className={`flex gap-3 max-w-[85%] sm:max-w-[75%] ${msg.role === 'user' ? 'flex-row-reverse' : 'flex-row'}`}>
+            <div className={\`flex gap-3 max-w-[85%] sm:max-w-[75%] \${msg.role === 'user' ? 'flex-row-reverse' : 'flex-row'}\`}>
               
-              <div className={`shrink-0 h-10 w-10 rounded-full flex items-center justify-center ${msg.role === 'user' ? 'bg-[var(--border)]' : 'bg-[var(--primary)] text-black'}`}>
+              <div className={\`shrink-0 h-10 w-10 rounded-full flex items-center justify-center \${msg.role === 'user' ? 'bg-[var(--border)]' : 'bg-[var(--primary)] text-black'}\`}>
                 {msg.role === 'user' ? <User size={20} /> : <Bot size={20} />}
               </div>
 
-              <div className={`p-4 rounded-2xl shadow-md ${
+              <div className={\`p-4 rounded-2xl shadow-md \${
                 msg.role === 'user' 
                   ? 'bg-[var(--border)] text-[var(--foreground)] rounded-tr-none border border-gray-700' 
                   : 'bg-[var(--secondary)] text-[var(--foreground)] rounded-tl-none border border-[var(--primary)]/30'
-              }`}>
+              }\`}>
                 {msg.role === 'user' ? (
                   <p className="whitespace-pre-wrap">{msg.content}</p>
                 ) : (
                   <div className="prose prose-invert max-w-none prose-p:leading-relaxed prose-pre:bg-black prose-pre:border prose-pre:border-gray-800 prose-img:rounded-lg prose-img:border prose-img:border-[var(--primary)]/50 prose-a:text-[var(--primary)] hover:prose-a:text-[var(--primary-dark)]">
-                    <ReactMarkdown 
-                      components={{
-                        a: ({node, href, children, ...props}) => {
-                          // Función simple para extraer el ID de YouTube
-                          const getYouTubeId = (url: string) => {
-                            const regExp = /^.*(youtu.be\/|v\/|u\/\w\/|embed\/|watch\?v=|\&v=)([^#\&\?]*).*/;
-                            const match = url.match(regExp);
-                            return (match && match[2].length === 11) ? match[2] : null;
-                          };
-
-                          if (href) {
-                            const ytId = getYouTubeId(href);
-                            if (ytId) {
-                              return (
-                                <div className="my-4 w-full aspect-video">
-                                  <iframe
-                                    className="w-full h-full rounded-lg border border-[var(--primary)]/50 shadow-lg shadow-[var(--primary)]/20"
-                                    src={`https://www.youtube.com/embed/${ytId}`}
-                                    title="YouTube video player"
-                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                    allowFullScreen
-                                  ></iframe>
-                                </div>
-                              );
-                            }
-                          }
-                          return <a href={href} {...props} target="_blank" rel="noopener noreferrer" className="underline font-semibold">{children}</a>;
-                        }
-                      }}
-                    >
-                      {msg.content}
-                    </ReactMarkdown>
+                    <ReactMarkdown>{msg.content}</ReactMarkdown>
                   </div>
                 )}
               </div>

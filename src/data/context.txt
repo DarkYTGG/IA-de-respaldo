@@ -376,12 +376,10 @@ IEEE Std 81 – Guide for Measuring Earth Resistivity and Ground Impedance.
 IEEE Std 450 – Maintenance of Lead-Acid Batteries.
 IEC 61936-1 – Power Installations Exceeding 1 kV AC.
 Videos recomendados en YouTube
-https://www.youtube.com/results?search_query=sistema+baterias+125v+subestacion
-https://www.youtube.com/results?search_query=sistema+puesta+a+tierra+subestacion
-https://www.youtube.com/results?search_query=funcionamiento+rele+proteccion+subestacion
-https://www.youtube.com/results?search_query=scada+subestacion+electrica
-https://www.youtube.com/results?search_query=operacion+interruptor+sf6+subestacion
-https://www.youtube.com/results?search_query=transformador+subestacion+explicacion
-https://www.youtube.com/watch?v=RF4_mSsaLRc
-https://www.youtube.com/watch?v=AayQVHAan2Q
+https://www.youtube.com/results?search_query=125VDC+battery+system+substation
+https://www.youtube.com/results?search_query=substation+grounding+system
+https://www.youtube.com/results?search_query=protective+relay+working+substation
+https://www.youtube.com/results?search_query=SCADA+electrical+substation
+https://www.youtube.com/results?search_query=SF6+circuit+breaker+operation
+https://www.youtube.com/results?search_query=substation+transformer+explained
 Si tu objetivo es dominar el funcionamiento de una subestación, el siguiente paso sería estudiar también transformadores de potencia, interruptores SF6, transformadores de corriente (CT), transformadores de potencial (PT/VT), pararrayos, relés ANSI (50, 51, 27, 59, 87, etc.) y el recorrido completo de una falla desde que ocurre hasta que el sistema la despeja. Con todos esos temas se obtiene una visión prácticamente completa del funcionamiento de una subestación moderna.
