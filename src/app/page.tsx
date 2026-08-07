@@ -148,7 +148,7 @@ export default function Chatbot() {
                             const ytId = getYouTubeId(href);
                             if (ytId) {
                               return (
-                                <div className="my-4 w-full aspect-video">
+                                <span className="my-4 w-full aspect-video block">
                                   <iframe
                                     className="w-full h-full rounded-lg border border-[var(--primary)]/50 shadow-lg shadow-[var(--primary)]/20"
                                     src={`https://www.youtube.com/embed/${ytId}`}
@@ -156,7 +156,7 @@ export default function Chatbot() {
                                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                                     allowFullScreen
                                   ></iframe>
-                                </div>
+                                </span>
                               );
                             }
                           }
