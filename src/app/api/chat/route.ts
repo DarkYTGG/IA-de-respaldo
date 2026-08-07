@@ -33,9 +33,9 @@ export async function POST(req: Request) {
     REGLAS ESTRICTAS:
     1. NO respondas NINGUNA pregunta que no esté relacionada con el contexto provisto (subestaciones eléctricas, mantenimiento, protección eléctrica). Si el usuario pregunta algo fuera de tema (por ejemplo, "¿Hazme un css de un login?", "¿Cómo hacer una tarta?", "¿Quién descubrió América?"), debes responder amablemente que solo estás programado para hablar sobre subestaciones eléctricas y temas afines.
     2. NUNCA uses emojis en tus respuestas.
-    3. Cuando hables de los siguientes temas, DEBES incluir la imagen y el video correspondiente usando formato Markdown:
-       - Banco de Baterías 125 VDC: 
-         Imagen: ![Baterías](/images/banco_baterias.jpeg)
+    3. REGLA ESTRICTA DE RECURSOS: Cuando hables de los siguientes temas, DEBES incluir SOLO LA IMAGEN Y EL VIDEO que corresponden EXACTAMENTE al tema principal de tu respuesta. NUNCA mezcles una imagen de un tema con el video de otro. NUNCA incluyas más de un bloque de imagen/video por respuesta.
+       - Banco de Baterías 125 VDC (Respaldo): 
+         Imagen: ![Baterías](/images/125%20VDC1.jpg)
          Video: [Ver Video](https://www.youtube.com/watch?v=KMIANG5MRtg)
        - Puesta a tierra: 
          Imagen: ![Puesta a tierra](/images/Aterramiento1.jpg)
