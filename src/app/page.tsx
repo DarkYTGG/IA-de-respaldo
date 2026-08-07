@@ -135,7 +135,37 @@ export default function Chatbot() {
                   <p className="whitespace-pre-wrap">{msg.content}</p>
                 ) : (
                   <div className="prose prose-invert max-w-none prose-p:leading-relaxed prose-pre:bg-black prose-pre:border prose-pre:border-gray-800 prose-img:rounded-lg prose-img:border prose-img:border-[var(--primary)]/50 prose-a:text-[var(--primary)] hover:prose-a:text-[var(--primary-dark)]">
-                    <ReactMarkdown>{msg.content}</ReactMarkdown>
+                    <ReactMarkdown 
+                      components={{
+                        a: ({node, href, children, ...props}) => {
+                          const getYouTubeId = (url: string) => {
+                            const regExp = /^.*(youtu.be\/|v\/|u\/\w\/|embed\/|watch\?v=|\&v=)([^#\&\?]*).*/;
+                            const match = url.match(regExp);
+                            return (match && match[2].length === 11) ? match[2] : null;
+                          };
+
+                          if (href) {
+                            const ytId = getYouTubeId(href);
+                            if (ytId) {
+                              return (
+                                <div className="my-4 w-full aspect-video">
+                                  <iframe
+                                    className="w-full h-full rounded-lg border border-[var(--primary)]/50 shadow-lg shadow-[var(--primary)]/20"
+                                    src={`https://www.youtube.com/embed/${ytId}`}
+                                    title="YouTube video player"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                    allowFullScreen
+                                  ></iframe>
+                                </div>
+                              );
+                            }
+                          }
+                          return <a href={href} {...props} target="_blank" rel="noopener noreferrer" className="underline font-semibold">{children}</a>;
+                        }
+                      }}
+                    >
+                      {msg.content}
+                    </ReactMarkdown>
                   </div>
                 )}
               </div>
