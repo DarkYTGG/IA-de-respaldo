@@ -1,0 +1,385 @@
+Si el tema es sobre subestaciones eléctricas, mantenimiento o protección eléctrica, estos son los principales conceptos que debes conocer. 98
+1. Respaldo eléctrico 125 VDC
+El sistema de 125 VDC (125 Voltios en Corriente Continua) es uno de los sistemas más importantes de una subestación eléctrica.
+Su objetivo es mantener energizados los equipos críticos cuando desaparece la alimentación en corriente alterna (AC).
+Los equipos alimentados normalmente son:
+Relés de protección.
+Interruptores de potencia (Breakers).
+Sistemas SCADA.
+PLC.
+Alarmas.
+Señalización.
+Comunicaciones.
+Equipos de medición.
+Sistemas de control.
+Cuando falla la energía AC, el banco de baterías entra inmediatamente en funcionamiento sin interrupción apreciable. Esto permite que los interruptores puedan abrir o cerrar durante una falla del sistema eléctrico. (Industrial Monitor Direct)
+Componentes
+Un sistema típico de 125VDC está compuesto por:
+Red AC
+     │
+Rectificador / Cargador
+     │
+Banco de baterías
+     │
+Tablero DC
+     │
+Carga crítica
+El cargador convierte:
+120 VAC
+220 VAC
+480 VAC
+↓
+125 VDC
+Mientras exista energía AC:
+El cargador alimenta las cargas.
+Mantiene las baterías en flotación.
+Cuando falla la AC:
+Las baterías suministran toda la energía.
+(Scribd)
+Banco de baterías
+Generalmente se utilizan baterías:
+Plomo-ácido estacionarias
+Níquel-Cadmio (Ni-Cd)
+Capacidad típica
+100 Ah
+200 Ah
+300 Ah
+400 Ah
+La autonomía suele diseñarse entre:
+4 horas
+8 horas
+24 horas
+Dependiendo de la criticidad de la instalación. (Industrial Monitor Direct)
+Ventajas del sistema 125VDC
+Alta confiabilidad.
+No presenta interrupciones durante fallas.
+Muy poco ruido eléctrico.
+Ideal para sistemas de protección.
+Fácil supervisión.
+2. Sistema de puesta a tierra (Grounding o Aterramiento)
+El aterramiento consiste en conectar todas las partes metálicas de una instalación a la tierra mediante conductores de baja resistencia.
+Su objetivo principal es:
+Proteger a las personas.
+Proteger los equipos.
+Disipar corrientes de falla.
+Disipar descargas atmosféricas.
+Estabilizar el potencial eléctrico del sistema. (OSHA)
+Tipos de puesta a tierra
+Tierra de protección (PE)
+Protege a las personas.
+Ejemplo:
+Carcasas metálicas
+Gabinetes
+Motores
+Tierra funcional
+Necesaria para el correcto funcionamiento de equipos electrónicos.
+Ejemplo
+SCADA
+PLC
+Relés digitales
+Tierra de servicio
+Es la conexión del neutro del transformador a tierra.
+Tierra contra rayos
+Conecta los pararrayos al sistema de tierra.
+3. Malla de tierra
+En subestaciones no se utiliza únicamente una barra enterrada.
+Se instala una red completa de conductores de cobre.
+──────────────
+│      │      │
+│      │      │
+──────────────
+│      │      │
+│      │      │
+──────────────
+Toda la estructura metálica se conecta a esta malla.
+Su función es distribuir las corrientes de falla por toda la superficie. (Grounding Earthing)
+4. ¿Por qué las subestaciones tienen gravilla?
+Esta es una de las preguntas más comunes.
+La gravilla no está colocada por decoración.
+Tiene varias funciones.
+Reducir el voltaje de paso
+Si ocurre una falla:
+La corriente entra al suelo.
+La gravilla aumenta la resistencia entre el suelo y los pies de una persona.
+Esto reduce considerablemente el riesgo de electrocución. (OSHA)
+Disminuir el voltaje de contacto
+Cuando alguien toca un equipo metálico energizado accidentalmente, la gravilla ayuda a limitar la corriente que atraviesa el cuerpo.
+Evitar vegetación
+La vegetación:
+conserva humedad
+atrae insectos
+dificulta el mantenimiento
+La gravilla evita su crecimiento.
+Mejor drenaje
+Después de la lluvia:
+el agua drena rápidamente
+disminuye el barro
+Menor mantenimiento
+No requiere cortar césped.
+5. Tipo de gravilla utilizada
+Generalmente:
+Piedra triturada.
+Granito triturado.
+Basalto triturado.
+Características:
+Diámetro:
+20–50 mm aproximadamente.
+Alta resistividad.
+No debe contener tierra ni arena.
+Debe permanecer limpia.
+En muchas subestaciones se usa piedra de aproximadamente 38–50 mm (1½–2 pulgadas), seleccionada por su alta resistividad eléctrica. (Reddit)
+6. Voltaje de paso
+Ocurre cuando una persona camina cerca del punto donde una corriente entra a tierra.
+Pie 1
+↓
+Suelo
+↓
+Pie 2
+Existe una diferencia de potencial entre ambos pies.
+La corriente puede atravesar el cuerpo.
+7. Voltaje de contacto
+Ocurre cuando una persona:
+toca un equipo metálico
+mientras está parada sobre el suelo
+La corriente circula:
+Mano
+↓
+Brazo
+↓
+Pecho
+↓
+Piernas
+↓
+Suelo
+Es uno de los riesgos más importantes en una subestación.
+8. Inspección del sistema de tierra
+Se revisa periódicamente:
+continuidad
+corrosión
+conexiones
+resistencia de puesta a tierra
+estado de las cámaras de inspección
+(Grounding Earthing)
+9. Mantenimiento del sistema 125VDC
+Las actividades más comunes son:
+Medición del voltaje.
+Medición de corriente.
+Limpieza de bornes.
+Verificación del cargador.
+Medición de densidad del electrolito (baterías de plomo-ácido).
+Pruebas de descarga.
+Inspección visual.
+Medición de temperatura.
+Verificación de alarmas.
+Revisión de fusibles.
+10. Fallas comunes
+En el sistema 125VDC
+Baterías sulfatadas.
+Fusibles abiertos.
+Rectificador averiado.
+Celdas dañadas.
+Bajo voltaje.
+Sobrecarga.
+En el aterramiento
+Corrosión.
+Conexiones flojas.
+Malla rota.
+Alta resistencia.
+Electrodos deteriorados.
+Normas técnicas relacionadas
+Las normas más utilizadas para estos sistemas son:
+IEEE Std 80 – Seguridad en sistemas de puesta a tierra de subestaciones.
+IEEE Std 81 – Medición de resistividad del suelo y resistencia de tierra.
+IEEE Std 450 – Mantenimiento de baterías de plomo-ácido estacionarias.
+IEEE Std 1188 – Mantenimiento de baterías VRLA.
+IEC 61936-1 – Instalaciones eléctricas de alta tensión.
+NFPA 70 (NEC) – Código Eléctrico Nacional.
+Documentación recomendada
+OSHA – Grounding (Puesta a tierra)
+Industrial Monitor Direct – Guía de sistemas 125VDC
+SEI Power – Soluciones de respaldo 125VDC
+SEI Power – Respaldo para Switchgear
+Grounding Inspection Pits Guide
+Videos recomendados (YouTube)
+¿Qué es un banco de baterías de 125 VDC en subestaciones? (búsqueda)
+Sistema de baterías 125 VDC (búsqueda)
+Puesta a tierra en subestaciones eléctricas (búsqueda)
+IEEE 80 Grounding explicado (búsqueda)
+¿Por qué las subestaciones usan gravilla? (búsqueda)
+Si este contenido es para una capacitación o entrevista en una empresa eléctrica (por ejemplo, CORPOELEC o una empresa de transmisión), también puedo prepararte un manual de 20 a 30 páginas con ilustraciones, diagramas, fotografías explicadas y preguntas frecuentes sobre respaldo 125 VDC, puesta a tierra, gravilla, interruptores, transformadores, relés de protección, SCADA y otros equipos de subestaciones.
+Perfecto. Si buscas aprender el tema como si fueras a trabajar en una subestación eléctrica o prepararte para una entrevista técnica, conviene entender cómo interactúan todos los equipos entre sí, no solo qué hace cada uno individualmente.
+1. Vista general de una subestación
+Una subestación es el punto donde la energía eléctrica se transforma, protege, controla y distribuye.
+Los principales sistemas son:
+Transformadores de potencia.
+Interruptores de potencia (Breakers).
+Seccionadores.
+Transformadores de corriente (TC/CT).
+Transformadores de potencial (TP/VT).
+Sistema de protección (Relés).
+Banco de baterías de 125 VDC.
+Cargador de baterías.
+Sistema de puesta a tierra.
+Sistema SCADA.
+Pararrayos.
+Barras (Busbars).
+Todos trabajan juntos para mantener la continuidad y seguridad del servicio.
+2. ¿Cómo se relaciona el sistema de 125 VDC con los demás equipos?
+Imagina que ocurre un apagón total dentro de la subestación.
+La corriente alterna desaparece.
+Normalmente esto apagaría todos los equipos de control, pero el sistema de 125 VDC entra inmediatamente en funcionamiento.
+Alimenta directamente a:
+✔ Relés de protección.
+✔ SCADA.
+✔ Alarmas.
+✔ Luces de emergencia.
+✔ Comunicaciones.
+✔ Bobinas de apertura del interruptor.
+✔ Bobinas de cierre del interruptor.
+Ejemplo práctico
+Supongamos que ocurre un cortocircuito.
+El proceso ocurre en milisegundos:
+Cortocircuito
+↓
+Transformador de corriente (CT)
+↓
+Relé de protección
+↓
+Relé detecta la falla
+↓
+Envía señal usando 125 VDC
+↓
+Breaker abre
+↓
+Se elimina la falla
+Si el banco de baterías no existiera:
+el relé no tendría alimentación
+el breaker no abriría
+la falla continuaría
+Por eso el respaldo en corriente continua es considerado uno de los sistemas más críticos de una subestación.
+3. ¿Cómo actúa el respaldo 125 VDC con un Breaker?
+Los breakers poseen dos bobinas importantes.
+Bobina de disparo (Trip Coil)
+Cuando recibe 125VDC:
+✔ libera el mecanismo
+✔ abre el interruptor
+✔ elimina la falla
+Bobina de cierre (Close Coil)
+También trabaja con 125VDC.
+Permite volver a cerrar el interruptor cuando el operador lo ordena.
+4. ¿Cómo actúa con los relés de protección?
+Los relés supervisan constantemente:
+Voltaje.
+Corriente.
+Frecuencia.
+Potencia.
+Factor de potencia.
+Distancia de falla.
+Cuando detectan un valor anormal:
+Analizan la falla.
+Deciden si es peligrosa.
+Activan el breaker usando el sistema 125VDC.
+Es decir:
+El relé no abre directamente el breaker.
+Solo envía una señal eléctrica.
+La energía para abrir realmente proviene del banco de baterías.
+5. ¿Cómo actúa con SCADA?
+SCADA significa:
+Supervisory Control And Data Acquisition
+Permite controlar la subestación desde kilómetros de distancia.
+Gracias al respaldo 125VDC, incluso durante un apagón el operador puede:
+abrir breakers
+cerrar breakers
+revisar alarmas
+conocer voltajes
+conocer corrientes
+detectar fallas
+6. ¿Cómo trabaja junto al sistema de aterramiento?
+Aquí ambos sistemas cumplen funciones distintas pero complementarias:
+Sistema 125VDC
+Su misión:
+Mantener energizados los equipos de control.
+Sistema de tierra
+Su misión:
+Llevar la corriente peligrosa al suelo.
+Nunca reemplazan la función del otro.
+Trabajan juntos para proteger equipos y personas.
+7. ¿Por qué toda la subestación está conectada a tierra?
+Todo elemento metálico se conecta a la malla:
+Transformadores.
+Breakers.
+Estructuras.
+Cercas.
+Gabinetes.
+Tableros.
+Soportes.
+Torres.
+Pararrayos.
+Si ocurre una descarga:
+La corriente siempre buscará el camino más fácil hacia tierra.
+Ese camino debe ser la malla de tierra, no una persona.
+8. La gravilla: mucho más que piedras
+Las piedras tienen funciones muy importantes.
+1. Aumentan la resistencia del suelo
+Esto reduce la corriente que podría atravesar a una persona.
+2. Disminuyen el voltaje de paso
+Cuando ocurre una falla:
+La corriente se dispersa por el terreno.
+La gravilla dificulta que esa corriente atraviese el cuerpo.
+3. Disminuyen el voltaje de contacto
+Al tocar un equipo metálico, la gravilla ayuda a limitar la corriente que puede circular por la persona.
+4. Mejoran el drenaje
+Evitan acumulaciones de agua y barro.
+5. Evitan vegetación
+Sin plantas:
+menos humedad
+menos corrosión
+mejor mantenimiento
+9. ¿Qué pasa durante una descarga atmosférica?
+Rayo
+↓
+Pararrayos
+↓
+Conductor
+↓
+Malla de tierra
+↓
+Suelo
+Toda la energía busca el camino de menor resistencia hasta disiparse en el terreno, evitando daños a los equipos.
+10. Preguntas frecuentes (FAQ)
+¿Qué pasa si se dañan las baterías?
+Los relés podrían apagarse.
+Los breakers podrían no abrir.
+La subestación pierde gran parte de su capacidad de protección.
+¿Por qué se usa corriente continua y no alterna?
+Porque la corriente continua es más estable para los sistemas de control y permite operar incluso cuando se pierde la alimentación en AC.
+¿Qué ocurre si falla el cargador?
+Las baterías siguen alimentando las cargas, pero solo durante el tiempo de autonomía para el que fueron diseñadas.
+¿Cada cuánto se revisan las baterías?
+Depende del plan de mantenimiento, pero normalmente se realizan inspecciones mensuales y pruebas de capacidad anuales o cada pocos años según el fabricante y las normas aplicables.
+¿Puede funcionar la subestación sin puesta a tierra?
+No. Sería extremadamente peligrosa para las personas y para los equipos.
+¿La gravilla conduce la electricidad?
+Mucho menos que el suelo húmedo, por eso se utiliza piedra triturada limpia y de alta resistividad.
+¿Qué pasa si un breaker no abre?
+El relé puede ordenar un esquema de respaldo para abrir otro interruptor y aislar la falla. Si esto no ocurre, la avería puede extenderse y afectar una parte mayor de la red.
+¿Qué ocurre cuando un transformador presenta una falla interna?
+Los relés de protección (por ejemplo, diferencial o Buchholz, según el tipo de transformador) detectan la anomalía y envían una orden al breaker para desconectarlo rápidamente.
+¿Qué pasa si un operador toca un gabinete metálico?
+Si todo funciona correctamente, el gabinete está conectado a la malla de tierra. En caso de una falla de aislamiento, la corriente se desvía hacia la tierra en lugar de atravesar el cuerpo del operador.
+¿Por qué los relés no alimentan directamente al breaker?
+Porque los relés solo generan una señal de control. La energía necesaria para mover el mecanismo del interruptor proviene del sistema de 125 VDC.
+Recursos para seguir aprendiendo
+Documentación técnica
+IEEE Std 80 – Guide for Safety in AC Substation Grounding.
+IEEE Std 81 – Guide for Measuring Earth Resistivity and Ground Impedance.
+IEEE Std 450 – Maintenance of Lead-Acid Batteries.
+IEC 61936-1 – Power Installations Exceeding 1 kV AC.
+Videos recomendados en YouTube
+https://www.youtube.com/results?search_query=125VDC+battery+system+substation
+https://www.youtube.com/results?search_query=substation+grounding+system
+https://www.youtube.com/results?search_query=protective+relay+working+substation
+https://www.youtube.com/results?search_query=SCADA+electrical+substation
+https://www.youtube.com/results?search_query=SF6+circuit+breaker+operation
+https://www.youtube.com/results?search_query=substation+transformer+explained
+Si tu objetivo es dominar el funcionamiento de una subestación, el siguiente paso sería estudiar también transformadores de potencia, interruptores SF6, transformadores de corriente (CT), transformadores de potencial (PT/VT), pararrayos, relés ANSI (50, 51, 27, 59, 87, etc.) y el recorrido completo de una falla desde que ocurre hasta que el sistema la despeja. Con todos esos temas se obtiene una visión prácticamente completa del funcionamiento de una subestación moderna.
